@@ -1,0 +1,8 @@
+etiquette,ordre,seuil_ep_max,seuil_ges_max,couleur
+A,1,70,6,#009C6D
+B,2,110,11,#52B153
+C,3,180,30,#A5CC74
+D,4,250,50,#F4E70F
+E,5,330,70,#F0B50F
+F,6,420,100,#EB8235
+G,7,,,#D7221F

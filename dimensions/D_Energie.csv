@@ -1,0 +1,8 @@
+energie,ordre,couleur,famille
+Électricité,1,#1423DC,Électrique
+Gaz,2,#E8833A,Fossile
+Réseau de chaleur,3,#96CD32,Réseau
+Fioul,4,#8C8C8C,Fossile
+Bois,5,#8C8C8C,Renouvelable
+"Autre (GPL, charbon…)",6,#8C8C8C,Fossile
+Non renseigné,7,#C8CAD0,Inconnu
